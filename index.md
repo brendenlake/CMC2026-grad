@@ -232,10 +232,14 @@ Readings are available on Canvas under "Modules"
 **Wednesday, November 25 — Thanksgiving break -- No class**
 
 **Monday, November 30 — Lecture 21: Learning and the poverty of the stimulus 2**
+- *Optional:* Perfors, A., Tenenbaum, J. B., & Regier, T. (2011). The learnability of abstract syntactic principles. *Cognition*, 118, 306-338.
+- *Optional:* Vong, W. K., Wang, W., Orhan, A. E., and Lake, B. M. (2024). Grounded language acquisition through the eyes and ears of a single child. *Science*, 383, 504-511
 
 ### Part V: The End
 
 **Wednesday, December 2 — Lecture 22: Auto-experimentation in cognitive science (guest lecture)**
+- *Optional:* Jagadish, A. K., Strittmatter, Y., Jacoby, N., Kachergis, G., Schulz, E., Daw, N., ... & Griffiths, T. L. (2026). Closing the Loop to Discover Psychological Theories with an Automated Cognitive Scientist. arXiv preprint arXiv:2606.26448.
+- *Optional:* Rmus, M., Jagadish, A. K., Mathony, M., Ludwig, T., & Schulz, E. (2026). Generating computational cognitive models using large language models. *Advances in Neural Information Processing Systems*, 38, 87796-87833. 
 
 **Wednesday, December 2 — Discussion (Optional): Project help from Brenden and Phoebe.
 
